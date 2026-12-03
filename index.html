@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-AO">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
@@ -8,7 +8,6 @@
     <link rel="stylesheet" href="css/style-body.css">
     <link rel="stylesheet" href="css/style-form.css">
     <link rel="stylesheet" href="css/style-conteudo.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="FontAwesome/fontawesome-free-6.5.2-web/fontawesome-free-6.5.2-web/css/all.css">
 
 </head>
@@ -30,15 +29,16 @@
 
         <section id="formu">
             <div class="form">
-                    <form name="formulario"  method="get" onsubmit="return login()">
+                    <form name="formulario" onsubmit="return login()">
+                            <p role="status">Demonstração académica: a validação ocorre apenas no navegador e não protege dados. Não utilize contas ou palavras-passe reais.</p>
                             <div class="icon"> <i class="fa-regular fa-user"></i> </div>  
                                     
                         <label class="user"> ENTRAR
-                                <input type="text" name="usuário" id="user" placeholder="Nome de usuário">
+                                <input type="text" id="user" placeholder="Nome de usuário">
                         </label>
 
                         <label class="pass"> SENHA
-                                <input type="password" name="senha" id="pass" placeholder="Senha">
+                                <input type="password" id="pass" placeholder="Senha">
                         </label>
 
                             <div class="US">
@@ -50,7 +50,7 @@
                             <input type="submit" value="Login" id="button" >
                    </form>  
                 <section class="lista-dados">
-                        <small class="dados">login / senha </small>
+                        <small class="dados">Credenciais fictícias para demonstração local (não são contas reais):</small>
                         <small class="dados">adminstrador: admin/1234 </small>
                         <small class="dados">professor: teacher/1234 </small>
                         <small class="dados">estudante: student/1234 </small>
@@ -60,7 +60,7 @@
        </section>
     </div>
 
-<script src="script/app.js"></script>
+<script src="script/app.js" defer></script>
 
 </body>
 </html>
